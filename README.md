@@ -1,29 +1,29 @@
 # NeoGGTU
 
-NeoGGTU 1.1.0 — клиентский мод для Minecraft Java Edition 26.3 и Fabric. Он рендерит мир в пониженном разрешении, восстанавливает кадр до полного разрешения и может генерировать промежуточные кадры.
+NeoGGTU 1.1.0 is a client-side Fabric mod for Minecraft Java Edition 26.3. It renders the world at a lower resolution, reconstructs the image at full resolution, and can generate intermediate frames.
 
-Для запуска нужны [Fabric Loader](https://fabricmc.net/use/installer/), [Fabric API](https://modrinth.com/mod/fabric-api) и [Cloth Config](https://modrinth.com/mod/cloth-config) для Minecraft 26.3. Mod Menu и Iris поддерживаются опционально.
+Install [Fabric Loader](https://fabricmc.net/use/installer/), [Fabric API](https://modrinth.com/mod/fabric-api), and [Cloth Config](https://modrinth.com/mod/cloth-config) for Minecraft 26.3. Mod Menu and Iris are optional.
 
-## Сборка
+## Building from source
 
-Установите JDK 25 и укажите его в `JAVA_HOME`. Для первой сборки нужен доступ к интернету.
+Install JDK 25 and set `JAVA_HOME` to its installation directory. The first build requires an internet connection.
 
-На Windows выполните в PowerShell:
+On Windows, run the following command in PowerShell.
 
 ```powershell
 .\gradlew.bat build
 ```
 
-На Linux или macOS:
+On Linux or macOS, run the following command.
 
 ```sh
 sh ./gradlew build
 ```
 
-Готовый мод `NeoGGTU-1.1.0+mc26.3.jar` и архив исходников создаются в `build/libs/`.
+The build produces `NeoGGTU-1.1.0+mc26.3.jar` and a sources JAR in `build/libs/`.
 
-## Лицензия
+## License
 
 Copyright © 2026 NeoGGTU.
 
-Код этой версии NeoGGTU распространяется на условиях GNU General Public License версии 3 (`GPL-3.0-only`). Полный текст находится в [LICENSE](LICENSE). Уведомления о сторонних материалах находятся в [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+This version of NeoGGTU is licensed under the GNU General Public License, version 3 (`GPL-3.0-only`). See [LICENSE](LICENSE) for the full text and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for third-party notices.
