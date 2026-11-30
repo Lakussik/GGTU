@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "package": "neoggtu.resolutionscaler.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "client.FrameLoopMixin",
+    "client.FramerateLimiterMixin",
+    "client.TickPresentMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "required": true,
+  "package": "neoggtu.resolutionscaler.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "client.AbstractConfigScreenAccessor",
+    "client.ClothConfigScreenMixin",
+    "client.FrameGenMixin",
+    "client.FrameSwapMixin",
+    "client.GameRendererMixin",
+    "client.HandPoseMixin",
+    "client.GlCommandEncoderMixin",
+    "client.LevelRendererAccessor",
+    "client.MinecraftAccessor",
+    "client.OptionsScreenMixin",
+    "client.SamplerCacheAccessor",
+    "client.ScreenChildrenAccessor",
+    "client.VideoSettingsScreenMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

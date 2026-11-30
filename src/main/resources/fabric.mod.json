@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "resolutionscaler",
+  "version": "${version}",
+
+  "name": "NeoGGTU",
+  "description": "More FPS with shaders, without losing sharpness. The world is drawn at a lower resolution and the mod rebuilds a full-size frame using detail from previous frames. Frame generation (x2-x4 or Auto) adds frames between the real ones for smoother motion. Works with Iris and Distant Horizons.",
+  "authors": [
+    "NeoGGTU"
+  ],
+  "license": "GPL-3.0-only",
+  "icon": "assets/resolutionscaler/icon.png",
+
+  "environment": "client",
+  "mixins": [
+    "resolutionscaler.mixins.json",
+    "resolutionscaler.mc263.mixins.json"
+  ],
+  "entrypoints": {
+    "main": [
+      "neoggtu.resolutionscaler.FabricEntry"
+    ],
+    "client": [
+      "neoggtu.resolutionscaler.FabricEntry"
+    ],
+    "modmenu": [
+      "neoggtu.resolutionscaler.client.ModMenuApiImpl"
+    ]
+  },
+
+  "depends": {
+    "fabricloader": ">=0.19.0",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*",
+    "cloth-config": ">=26.3.0"
+  },
+  "suggests": {
+    "modmenu": "*",
+    "iris": "*"
+  }
+}
